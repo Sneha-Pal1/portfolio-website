@@ -1,3 +1,5 @@
+"use client";
+
 import { useState } from "react";
 import Alert from "../components/Alert";
 import { Particles } from "../components/Particles";
@@ -40,7 +42,7 @@ const Contact = () => {
             email: formData.email,
             message: formData.message,
           }),
-        }
+        },
       );
 
       const result = await response.json();

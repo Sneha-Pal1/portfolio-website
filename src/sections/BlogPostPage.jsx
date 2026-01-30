@@ -1,13 +1,14 @@
+"use client";
+
 import React, { useEffect } from "react";
-import { useParams, useNavigate } from "react-router-dom";
+import { useRouter } from "next/navigation";
 import Navbar from "./Navbar";
 import Footer from "./Footer";
 import BlogPost from "../components/BlogPost";
 import { myBlogs } from "../constants";
 
-const BlogPostPage = () => {
-  const { id } = useParams();
-  const navigate = useNavigate();
+const BlogPostPage = ({ id }) => {
+  const router = useRouter();
   const blog = myBlogs.find((b) => b.id.toString() === id);
 
   useEffect(() => {
@@ -20,7 +21,7 @@ const BlogPostPage = () => {
       <div className="min-h-screen bg-black text-white flex flex-col items-center justify-center p-4">
         <h1 className="text-3xl font-bold mb-4">Blog Post Not Found</h1>
         <button
-          onClick={() => navigate("/blogs")}
+          onClick={() => router.push("/blogs")}
           className="px-4 py-2 bg-indigo-600 rounded-lg hover:bg-indigo-700 transition-colors"
         >
           Back to Blogs
@@ -97,7 +98,7 @@ const BlogPostPage = () => {
 
           <div className="mt-12 pt-8 border-t border-white/10 flex justify-between items-center">
             <button
-              onClick={() => navigate("/blogs")}
+              onClick={() => router.push("/blogs")}
               className="px-6 py-3 rounded-xl bg-white/5 hover:bg-white/10 transition-colors text-white font-medium flex items-center gap-2"
             >
               ← Back to Blogs

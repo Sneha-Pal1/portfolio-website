@@ -1,18 +1,10 @@
+"use client";
+
 import { useState } from "react";
 import { motion } from "motion/react";
 function Navigation() {
   return (
     <ul className="nav-ul">
-      <li className="nav-li">
-        <a className="nav-link" href="/#home">
-          Home
-        </a>
-      </li>
-      <li className="nav-li">
-        <a className="nav-link" href="/#about">
-          About
-        </a>
-      </li>
       <li className="nav-li">
         <a className="nav-link" href="/#work">
           Work
@@ -24,8 +16,19 @@ function Navigation() {
         </a>
       </li>
       <li className="nav-li">
-        <a className="nav-link" href="/blogs">
+        <a
+          className="nav-link text-transparent bg-clip-text bg-gradient-to-r from-aqua to-mint hover:from-mint hover:to-aqua transition-all"
+          href="/blogs"
+        >
           Blogs
+        </a>
+      </li>
+      <li className="nav-li">
+        <a
+          className="nav-link text-transparent bg-clip-text bg-gradient-to-r from-lavender to-fuchsia hover:from-fuchsia hover:to-lavender transition-all"
+          href="/newsletters"
+        >
+          Newsletters
         </a>
       </li>
     </ul>

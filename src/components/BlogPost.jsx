@@ -1,3 +1,5 @@
+"use client";
+
 import { motion } from "motion/react";
 import { useState } from "react";
 
@@ -1731,7 +1733,7 @@ const BlogPost = ({ blog, onClose, isPage = false }) => {
                             strokeWidth="0.5"
                           />
                         );
-                      }
+                      },
                     )}
                     {/* Power Law Line (black/dark) */}
                     <path

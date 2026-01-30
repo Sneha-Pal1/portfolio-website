@@ -1,3 +1,5 @@
+"use client";
+
 import { Canvas, useFrame } from "@react-three/fiber";
 import HeroText from "../components/HeroText";
 import ParallaxBackground from "../components/parallaxBackground";
@@ -18,7 +20,7 @@ const Hero = () => {
       ([entry]) => {
         setIsInView(entry.isIntersecting);
       },
-      { threshold: 0 }
+      { threshold: 0 },
     );
 
     if (sectionRef.current) {
@@ -31,7 +33,7 @@ const Hero = () => {
   return (
     <section
       ref={sectionRef}
-      className="flex items-start justify-center min-h-screen overflow-hidden md:items-start md:justify-start c-space"
+      className="flex items-start justify-center min-h-screen overflow-hidden md:items-start md:justify-start c-space pt-20"
     >
       <HeroText />
       <ParallaxBackground />
@@ -47,7 +49,7 @@ const Hero = () => {
             <Float>
               <Astronaut
                 scale={isMobile ? 0.2 : 0.3}
-                position={isMobile ? [0, -2, -0.5] : [1.3, -1, 0]}
+                position={isMobile ? [0, -2, -0.5] : [2.5, -1, 0]}
               />
             </Float>
             <Rig />
@@ -64,7 +66,7 @@ function Rig() {
       state.camera.position,
       [state.mouse.x / 10, 1 + state.mouse.y / 10, 3],
       0.5,
-      delta
+      delta,
     );
   });
 }

@@ -1,3 +1,5 @@
+"use client";
+
 import React, { useEffect, useRef } from "react";
 import { useGLTF, useAnimations } from "@react-three/drei";
 import { useMotionValue, useSpring } from "motion/react";
@@ -6,7 +8,7 @@ import { useFrame } from "@react-three/fiber";
 export function Astronaut(props) {
   const group = useRef();
   const { nodes, materials, animations } = useGLTF(
-    "https://res.cloudinary.com/dnhk0mn2o/image/upload/v1769406396/tenhun_falling_spaceman_fanart_qkaium.glb"
+    "https://res.cloudinary.com/dnhk0mn2o/image/upload/v1769406396/tenhun_falling_spaceman_fanart_qkaium.glb",
   );
   const { actions } = useAnimations(animations, group);
   useEffect(() => {
@@ -119,4 +121,6 @@ export function Astronaut(props) {
   );
 }
 
-useGLTF.preload("https://res.cloudinary.com/dnhk0mn2o/image/upload/v1769406396/tenhun_falling_spaceman_fanart_qkaium.glb");
+useGLTF.preload(
+  "https://res.cloudinary.com/dnhk0mn2o/image/upload/v1769406396/tenhun_falling_spaceman_fanart_qkaium.glb",
+);

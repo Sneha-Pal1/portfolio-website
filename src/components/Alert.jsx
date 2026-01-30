@@ -1,3 +1,5 @@
+"use client";
+
 import { motion, AnimatePresence } from "motion/react";
 const Alert = ({ type, text }) => {
   const alertVarients = {

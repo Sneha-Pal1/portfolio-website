@@ -1,3 +1,5 @@
+"use client";
+
 import { FlipWords } from "./FlipWords";
 import { motion } from "motion/react";
 import DownloadCVButton from "./DownloadCVButton";

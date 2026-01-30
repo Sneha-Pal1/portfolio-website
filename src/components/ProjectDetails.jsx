@@ -1,3 +1,5 @@
+"use client";
+
 import { motion } from "motion/react";
 const ProjectDetails = ({
   title,
@@ -30,14 +32,18 @@ const ProjectDetails = ({
         <div className="p-6 sm:p-8 space-y-6">
           <div>
             <h5 className="text-3xl font-bold text-white mb-2">{title}</h5>
-            <p className="text-lg text-neutral-300 leading-relaxed">{description}</p>
+            <p className="text-lg text-neutral-300 leading-relaxed">
+              {description}
+            </p>
           </div>
 
           <div className="space-y-4">
             {subDescription.map((subDesc, index) => (
               <div key={index} className="flex gap-3">
                 <div className="mt-2 size-1.5 rounded-full bg-royal shrink-0" />
-                <p className="text-neutral-400 text-sm sm:text-base leading-relaxed">{subDesc}</p>
+                <p className="text-neutral-400 text-sm sm:text-base leading-relaxed">
+                  {subDesc}
+                </p>
               </div>
             ))}
           </div>
@@ -65,7 +71,10 @@ const ProjectDetails = ({
                 className="flex-1 sm:flex-none inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl bg-white text-black font-bold text-sm hover:scale-105 active:scale-95 transition-all"
               >
                 {repoLabel}
-                <img src="assets/arrow-up.svg" className="size-4 filter invert" />
+                <img
+                  src="assets/arrow-up.svg"
+                  className="size-4 filter invert"
+                />
               </a>
               <a
                 href={liveUrl}

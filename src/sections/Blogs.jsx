@@ -1,3 +1,5 @@
+"use client";
+
 import React, { useState } from "react";
 import Navbar from "./Navbar";
 import Footer from "./Footer";
@@ -19,17 +21,22 @@ const Blogs = () => {
   return (
     <>
       <Navbar />
-      <div className="container mx-auto max-w-7xl">
+      <div className="container mx-auto max-w-7xl min-h-screen">
         <section
           onMouseMove={handleMouseMove}
-          className="relative c-space section-spacing pb-24"
+          className="relative c-space pb-24 pt-24"
         >
-          <h2 className="text-heading">My Blog Posts</h2>
-          <p className="subtext mt-2">
-            Stay tuned — I'll add more blogs later as I continue learning and
-            building.
-          </p>
-          <div className="bg-gradient-to-r from-transparent via-neutral-700 to-transparent mt-12 h-[1px] w-full" />
+          <div className="mb-12">
+            <h2 className="text-5xl md:text-6xl font-bold text-white mb-4">
+              My Blog Posts
+            </h2>
+            <p className="text-xl text-sand/80 max-w-3xl">
+              Stay tuned — I'll add more blogs later as I continue learning and
+              building. Sharing insights, tutorials, and experiences from my
+              journey in tech.
+            </p>
+          </div>
+          <div className="bg-gradient-to-r from-aqua/30 via-mint/30 to-aqua/30 mt-12 h-[2px] w-full rounded-full" />
           {myBlogs.map((blog) => (
             <BlogEntry key={blog.id} {...blog} setPreview={setPreview} />
           ))}

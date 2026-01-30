@@ -389,3 +389,45 @@ export const reviews = [
     img: "https://robohash.org/eve",
   },
 ];
+
+export const myNewsletters = [
+  {
+    id: 1,
+    title: "The Future of AI in Software Development",
+    description:
+      "Exploring how artificial intelligence is reshaping the way we build, test, and deploy software applications.",
+    date: "Week of Jan 20, 2026",
+    image: "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800",
+    tags: [
+      { id: 1, name: "AI" },
+      { id: 2, name: "Development" },
+      { id: 3, name: "Future Tech" },
+    ],
+  },
+  {
+    id: 2,
+    title: "Building Scalable Systems: Lessons Learned",
+    description:
+      "Key insights and practical approaches for designing and maintaining large-scale distributed systems.",
+    date: "Week of Jan 13, 2026",
+    image: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=800",
+    tags: [
+      { id: 1, name: "Architecture" },
+      { id: 2, name: "Best Practices" },
+      { id: 3, name: "Scaling" },
+    ],
+  },
+  {
+    id: 3,
+    title: "Web3 and Decentralization Trends",
+    description:
+      "Understanding the shift towards decentralized web technologies and their impact on modern applications.",
+    date: "Week of Jan 6, 2026",
+    image: "https://images.unsplash.com/photo-1639762681485-074b7f938ba0?w=800",
+    tags: [
+      { id: 1, name: "Web3" },
+      { id: 2, name: "Blockchain" },
+      { id: 3, name: "Innovation" },
+    ],
+  },
+];

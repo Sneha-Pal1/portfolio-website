@@ -1,3 +1,5 @@
+"use client";
+
 import React, { useState } from "react";
 import ProjectDetails from "./ProjectDetails";
 
@@ -47,7 +49,10 @@ const Project = ({
           className="flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 border border-white/10 text-sm font-medium hover:bg-white hover:text-black transition-all duration-300"
         >
           Read More
-          <img src="assets/arrow-right.svg" className="w-4 group-hover:translate-x-1 transition-transform" />
+          <img
+            src="assets/arrow-right.svg"
+            className="w-4 group-hover:translate-x-1 transition-transform"
+          />
         </button>
       </div>
       <div className="bg-gradient-to-r from-transparent via-neutral-700 to-transparent h-[1px] w-full" />
